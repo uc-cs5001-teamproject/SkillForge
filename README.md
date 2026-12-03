@@ -1,7 +1,5 @@
 # SkillForge
 
-*HW 14 – Design Notebook*
-
 ---
 
 ## Contents
