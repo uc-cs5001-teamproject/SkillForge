@@ -125,11 +125,12 @@ As of the last update to this notebook (12/2/2026), no expenses have been made o
 - [Open3D](https://www.open3d.org/) → Point cloud processing, RGB-D fusion, and triangle mesh reconstruction.
 - [MuJoCo](https://mujoco.org/) → Physics-based robotic simulation and policy evaluation.
 
-### repository links: (Other stuff not already linked?)
+
+#### Meeting Notes
 
 meeting notes: [Meeting_Notes](https://github.com/uc-cs5001-teamproject/SkillForge/tree/main/Meeting_Notes)
 
-#### evidence of 45 hours of effort per member
+### evidence of 45 hours of effort per member
 
 - Noah Schumacher: [Design_Notebooks/schumacher_notebook.pdf](https://github.com/uc-cs5001-teamproject/SkillForge/blob/main/Design_Notebooks/schumacher_notebook.pdf)
 - Ryan Broyles: [Design_Notebooks/Broyles_notebook.pdf](https://github.com/uc-cs5001-teamproject/SkillForge/blob/main/Design_Notebooks/broyles_notebook.pdf)
