@@ -134,6 +134,6 @@ meeting notes: [Meeting_Notes](https://github.com/uc-cs5001-teamproject/SkillFor
 
 - Noah Schumacher: [Design_Notebooks/schumacher_notebook.pdf](https://github.com/uc-cs5001-teamproject/SkillForge/blob/main/Design_Notebooks/schumacher_notebook.pdf)
 - Ryan Broyles: [Design_Notebooks/Broyles_notebook.pdf](https://github.com/uc-cs5001-teamproject/SkillForge/blob/main/Design_Notebooks/broyles_notebook.pdf)
-- Manjinder Kaur:
+- Manjinder Kaur: [Design_Notebooks/kaur_notebook.pdf](https://github.com/uc-cs5001-teamproject/SkillForge/blob/main/Design_Notebooks/kaur_notebook.pdf)
 - Minh Nguyen: [Design_Notebooks/Minh_notebook.pdf](https://github.com/uc-cs5001-teamproject/SkillForge/blob/main/Design_Notebooks/minh_notebook.pdf)
 - Akshat Chaturvedi: [Design_Notebooks/Akshat.pdf](https://github.com/uc-cs5001-teamproject/SkillForge/blob/main/Design_Notebooks/Akshat_Notebook.pdf)
