@@ -1,7 +1,5 @@
 # SkillForge
 
----
-
 ## Contents
 
 - [Team Members and Abstract](#team-members-and-abstract)
